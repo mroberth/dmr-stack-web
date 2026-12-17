@@ -1,0 +1,147 @@
+/* ==========================================================================
+   DMR Stack — Brand Tokens (Fuente única de verdad visual)
+   Alineado con .antigravity/SKILLS/dmr-stack-design/references/brand-tokens.md
+   Regla 85 / 12 / 3 · Contraste WCAG AA · Modo Claro (default) y Oscuro (#0A1136)
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  /* Superficies y lienzo (85 % neutro) */
+  --bg-canvas: #f8f9fa;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f1f5f9;
+
+  /* Bordes */
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --border-focus: #008ba5;
+
+  /* Tipografía y tinta (prohibido #000000) */
+  --text-primary: #0a1136;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /* Identidad e interacción (12 % estructura + 3 % chispa menta) */
+  --brand-primary: #0a1136;
+  --brand-primary-hover: #162052;
+  --brand-primary-fg: #ffffff;
+  --brand-interactive: #008ba5;
+  --brand-interactive-hover: #006f85;
+  --brand-accent: #26d3b4;
+  --brand-accent-fg: #0a1136;
+  --brand-tint: #e6f7f5;
+  --brand-accent-soft: #e6faf6;
+
+  /* Cabecera hero oscura y superposiciones */
+  --hero-bg: #0a1136;
+  --hero-surface: #111a4a;
+  --hero-border: #233075;
+  --hero-text: #f8f9fa;
+  --hero-subtext: rgba(248, 249, 250, 0.82);
+  --overlay: rgba(10, 17, 54, 0.62);
+  --overlay-light: rgba(255, 255, 255, 0.14);
+  --overlay-dark: rgba(10, 17, 54, 0.16);
+
+  /* Estados del sistema (separados del menta de marca) */
+  --status-success-fg: #15803d;
+  --status-success-bg: #dcfce7;
+  --status-success-border: #86efac;
+
+  --status-warning-fg: #92400e;
+  --status-warning-bg: #fef3c7;
+  --status-warning-border: #fde68a;
+
+  --status-danger-fg: #b91c1c;
+  --status-danger-bg: #fee2e2;
+  --status-danger-border: #fca5a5;
+
+  --status-info-fg: #0369a1;
+  --status-info-bg: #e0f2fe;
+  --status-info-border: #7dd3fc;
+
+  /* Sombras teñidas con #0A1136 (solo elementos flotantes) */
+  --shadow-floating: 0 10px 28px -10px rgba(10, 17, 54, 0.18);
+  --shadow-modal: 0 24px 48px -16px rgba(10, 17, 54, 0.24);
+  --shadow-header: 0 6px 20px -12px rgba(10, 17, 54, 0.12);
+
+  /* Tipografía */
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Escala de espaciado (múltiplos estrictos de 4px) */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-base: 16px;
+  --space-lg: 20px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+  --space-section: 88px;
+
+  /* Radios web oficiales */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Anchos máximos */
+  --container-max: 1200px;
+  --reading-max: 68ch;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0a1136;
+  --bg-surface: #111a4a;
+  --bg-elevated: #18235e;
+  --bg-subtle: #152054;
+
+  --border-subtle: #233075;
+  --border-strong: #334494;
+  --border-focus: #26d3b4;
+
+  --text-primary: #f8f9fa;
+  --text-secondary: #b8c2e0;
+  --text-muted: #7e8bb8;
+
+  --brand-primary: #26d3b4;
+  --brand-primary-hover: #1fc2a4;
+  --brand-primary-fg: #0a1136;
+  --brand-interactive: #2cc4df;
+  --brand-interactive-hover: #56d3e9;
+  --brand-accent: #26d3b4;
+  --brand-accent-fg: #0a1136;
+  --brand-tint: rgba(38, 211, 180, 0.14);
+  --brand-accent-soft: rgba(38, 211, 180, 0.16);
+
+  --hero-bg: #070c29;
+  --hero-surface: #111a4a;
+  --hero-border: #233075;
+  --hero-text: #f8f9fa;
+  --hero-subtext: rgba(248, 249, 250, 0.82);
+  --overlay: rgba(4, 7, 24, 0.78);
+  --overlay-light: rgba(255, 255, 255, 0.12);
+  --overlay-dark: rgba(0, 0, 0, 0.28);
+
+  --status-success-fg: #4ade80;
+  --status-success-bg: rgba(74, 222, 128, 0.14);
+  --status-success-border: rgba(74, 222, 128, 0.35);
+
+  --status-warning-fg: #fbbf24;
+  --status-warning-bg: rgba(251, 191, 36, 0.14);
+  --status-warning-border: rgba(251, 191, 36, 0.35);
+
+  --status-danger-fg: #f87171;
+  --status-danger-bg: rgba(248, 113, 113, 0.14);
+  --status-danger-border: rgba(248, 113, 113, 0.35);
+
+  --status-info-fg: #38bdf8;
+  --status-info-bg: rgba(56, 189, 248, 0.14);
+  --status-info-border: rgba(56, 189, 248, 0.35);
+
+  --shadow-floating: 0 12px 32px -8px rgba(4, 7, 24, 0.55);
+  --shadow-modal: 0 24px 56px -12px rgba(4, 7, 24, 0.72);
+  --shadow-header: 0 8px 24px -12px rgba(4, 7, 24, 0.52);
+}
